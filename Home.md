@@ -33,5 +33,6 @@ G POWER 2: [Reinforcements.] 50-75% chance of success. Summon a hoard of zombies
 (If calling for reinforcements fails, must wait 25 seconds to try again)
 
 CREDITS:
-Origin Mod created by Apace100
+Origins Mod created by Apace100
+MobOrigins Mod created by UltrasBot
 OriginsSMP modpack assembled by LevyTrotsky
